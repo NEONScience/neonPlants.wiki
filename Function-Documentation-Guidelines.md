@@ -1,4 +1,6 @@
 # Documentation Guidelines
+
+Best practices for making consistent function documentation within neonPlants:
 * @title: First word capitalized, other words lower-case. Title should succinctly state what function does.
 * @description: A 1-2 sentence high-level summary of required inputs and what the function produces with them. Include a data-product-specific modification of this statement: "Data inputs are [NEON data product name] (DP1.#####.001) retrieved using the neonUtilities::loadByProduct() function (preferred), data downloaded from the NEON Data Portal, or input data tables with an equivalent structure and representing the same site x month combinations."
 * @details: Summarize those details necessary for a user to understand required function inputs and effectively work with function output. For example, if there are duplicates in the input data, how does the function handle them? If there are analytical replicates, how does the function process them? Are lower-level quality flags preserved or filtered out if a higher-level calculation is made?
