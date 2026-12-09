@@ -25,7 +25,7 @@ Diameter increments greater than 3.5 cm/year are flagged (this threshold comes f
 The estimateAllometricWoodyMass companion function assigns taxa-specific or group-specific allometric equations and estimates aboveground biomass (agb_kg). Biomass for the majority of trees is estimated using equations from _Chojnacky et al. 2014_. However, biomass for tropical species at GUAN is estimated using equations from _Chave et al. 2014_, and _Metrosideros polymorpha_ biomass at the NEON PUUM site is estimated using a species-specific equation from _Litton & Kaufman 2008_. Additionally, _Rhamnus davurica_ biomass is estimated with a species-specific equation from _Zhang et al. 2012_. 
 
 ## Increment Estimation
-The estimateIncrement companion function computes biomass change and annualized biomass increment using observed and estimated dates. Estimated dates are used only for “recruitment” and “mortality” events.
+The `estimateIncrement` companion function computes biomass change and annualized biomass increment using observed and estimated dates. Estimated dates are used only for “recruitment” and “mortality” events.
 
 
 ## Output Tables
