@@ -1,13 +1,13 @@
 # Woody Productivity (ANPP) Workflow Summary For neonPlants Functions
 ## Purpose
-The function logic estimates woody ANPP from NEON Vegetation Structure data using vst_apparentindividual, vst_mappingandtagging, and vst_perplotperyear input tables that are expected to be downloaded by the user via neonUtilities::loadByProduct.
+The function logic estimates woody ANPP from NEON Vegetation Structure data using vst_apparentindividual, vst_mappingandtagging, and vst_perplotperyear input tables that are expected to be downloaded by the user via `neonUtilities::loadByProduct`.
 
 # Overall Workflow
-The neonPlants::estimateWoodProd function validates inputs, generates timecourse data for individual trees, estimates tree-level biomass, calculates biomass increment, and then aggregates to plot and site scales.
+The `neonPlants::estimateWoodProd` function validates inputs, generates timecourse data for individual trees, estimates tree-level biomass, calculates biomass increment, and then aggregates to plot and site scales.
 
 # Function Logic
 ## Transition Reconstruction
-The companion neonPlants::calculateTransitions function is called within estimateWoodProd to:
+The companion `neonPlants::calculateTransitions` function is called within `estimateWoodProd` to:
 * Create complete individual histories across sampling events,
 * Infer live/dead status through sampling gaps, 
 * Identify missing observations and interpolate missing diameters when sufficient data are available.
