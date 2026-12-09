@@ -13,7 +13,7 @@ The companion neonPlants::calculateTransitions function is called within estimat
 * Identify missing observations and interpolate missing diameters when sufficient data are available.
 * Identify recruitment and mortality events, and estimate the date that recruitment/mortality likely occurred.
 * Assign a likely stemDiameter at the recruitment/mortality estimated date.
-* Flag unexpected stemDiameter increments >= 3.5 cm/year and note in the "incrementFlag" column.
+* Flag unexpected stemDiameter increments >= 3.5 cm/year and note in the "incrementFlag" column. See [Increment Flagging Details](https://github.com/NEONScience/neonPlants/wiki/Function-Documentation-%E2%80%90-estimateWoodProd-increment-flagging) for more information.
 
 ## Recruitment and Mortality
 Recruitment and mortality dates are estimated as the midpoint between two recorded sampling event dates if the sampling interval is > 1 year; otherwise the actual date of sampling is used. Implausible recruitment diameters are replaced with modeled values when sufficient data exist – this can happen when a large tree was missed in the first year of sampling.
